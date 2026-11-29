@@ -1,0 +1,16 @@
+# Python and IDE
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+
+# Artefatos de execução
+*.log
